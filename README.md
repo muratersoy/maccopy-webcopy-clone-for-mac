@@ -43,7 +43,13 @@ You can directly download the fully compiled and native macOS app from the repos
 
 1. Extract the downloaded `MacCopy.zip`.
 2. Move `MacCopy.app` to your **Applications** folder.
-3. Open it and start downloading websites!
+3. Because the app is not signed with an Apple Developer Account, macOS might block it.
+   *(In Turkish macOS: "“MacCopy” hasar görmüş olduğu için açılamıyor. Onu Çöp Sepeti’ne taşımalısınız.")*
+4. Open **Terminal** and run the following command to bypass Gatekeeper:
+   ```bash
+   xattr -cr /Applications/MacCopy.app
+   ```
+5. You can now open the app normally!
 
 ---
 
